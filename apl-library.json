@@ -1,20 +1,20 @@
 {
-  "name": "rocketchat_api",
-  "package": "rocketchat_API",
-  "version": "1.0.0",
-  "title": "مكتبة rocketchat_api — مكتبة rocketchat_API للغة APL للغة APL",
-  "description": "مكتبة rocketchat_API للغة APL. كلمات عربية للغة APL تلف حزمة rocketchat_API.",
-  "entry": "rocketchat_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rocketchat_API"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rocketchat_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rocketchat_api"
+ "name": "rocketchat_api",
+ "package": "rocketchat_API",
+ "version": "1.0.0",
+ "title": "مكتبة rocketchat_api للغة APL",
+ "description": "مكتبة rocketchat_API للغة APL. كلمات عربية للغة APL تلف حزمة rocketchat_API.",
+ "entry": "rocketchat_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rocketchat_API"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rocketchat_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rocketchat_api"
 }
