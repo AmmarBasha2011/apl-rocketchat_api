@@ -3,7 +3,7 @@
  "package": "rocketchat_API",
  "version": "1.0.0",
  "title": "مكتبة rocketchat_api للغة APL",
- "description": "مكتبة rocketchat_API للغة APL. كلمات عربية للغة APL تلف حزمة rocketchat_API.",
+ "description": "إدارة قنوات Rocket.Chat بأسماء عربية: الرسائل والمستخدمون.",
  "entry": "rocketchat_api_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
