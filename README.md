@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة rocketchat_api للغة APL
 
 مكتبة rocketchat_API للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rocketchat_API`.
